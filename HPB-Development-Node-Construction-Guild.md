@@ -42,49 +42,60 @@ Users who do not meet the standard need to contact the network service provider 
 ## 2. Source code building example
 
 (1)      Step 1 determine the program execution path
-             Enter **sudo mkdir** */home/ghpb-bin* to create the program execution path; among which /home/ghpb-bin can be changed to the specified path；             
+
+         Enter **sudo mkdir** */home/ghpb-bin* to create the program execution path; among which /home/ghpb-bin can be changed to the specified path；             
    Switch to ROOT user and enter the ROOT account and password as required;
 
 (2)      Step 2 Select the download path
+
         Enter **cd** */home/* in which /home/ can be changed to the specified path;
 
 (3)       Step 3 Download HPB main network executable program Download HPB main network executable
+
         Enter **sudo git clone** *https://github.com/hpb-project/hpb-release*
 
    Hint: If it shows go-hpb already exists, enter the command: rm -rf go-hpb before downloading the go-hpb source.
 
 (4)       Step 4 Visit the HPB main network executable program
-             Enter **cd** *hpb-release/* to visit hpb-release directory, enter  ls command to visit directory file, and bin, config, and README.md three files are available.
+
+          Enter **cd** *hpb-release/* to visit hpb-release directory, enter  ls command to visit directory file, and bin, config, and README.md three files are available.
 
 (5)       Step 5 Copy creation file into the execution path
-             Enter **cd** *config/* to visit config directory and continue to enter **sudo** **cp** *gensis.json /home/ghpb-bin/**;* where /hone/gphb-bin/ is program execution path that you set.
+
+          Enter **cd** *config/* to visit config directory and continue to enter **sudo** **cp** *gensis.json /home/ghpb-bin/**;* where /hone/gphb-bin/ is program execution path that you set.
 
 (6)        Step 6 Enter the download path
-             Enter **cd** */home/* to download the source code to the home directory, where /home/ can be changed to the source download path.
+
+           Enter **cd** */home/* to download the source code to the home directory, where /home/ can be changed to the source download path.
 
 Index: [HPB source code](https://github.com/hpb-project)
 
 (7)        Step 7 compile go-hpb
- Enter **cd** *go-hpb/*; continue to enter **make all** to compile go-hpb;
 
-(8)          Step 8 copy the program into the execution path
-             Enter **sudo cp** *build/bin/\* /home/ghpb-bin/*;
-             in which /home/ghpb-bin/ is the program execution path set for you;
+           Enter **cd** *go-hpb/*; continue to enter **make all** to compile go-hpb;
 
-(9)          Step 9 Initialize the node
-             Enter **cd** */home/ghpb-bin/* to visit the program execution path; continue to enter **sudo** *./ghpb* **--datadir** *node/data* **init** * Gensis.json*, when "Successfully wrote genesis state database=chaindata" appears, continue the next step; /home/ghpb-bin/ is the program execution path set for you;
+(8)        Step 8 copy the program into the execution path
+
+           Enter **sudo cp** *build/bin/\* /home/ghpb-bin/*;
+           in which /home/ghpb-bin/ is the program execution path set for you;
+
+(9)        Step 9 Initialize the node
+
+           Enter **cd** */home/ghpb-bin/* to visit the program execution path; continue to enter **sudo** *./ghpb* **--datadir** *node/data* **init** * Gensis.json*, when "Successfully wrote genesis state database=chaindata" appears, continue the next step; /home/ghpb-bin/ is the program execution path set for you;
 
 (10)         Step 10 Export the account
-                Export your account information file from HPB wallet, enter cd node/data/ and continue to enter mkdir keystore. Enter ls to see ghpb and keystore two files.
 
-​               Enter the path /home/ghpb-bin/node/data/keystore in order, and copy the account information file into the keystore folder.
+             Export your account information file from HPB wallet, enter cd node/data/ and continue to enter mkdir keystore. Enter ls to see ghpb and keystore two files.
+
+​             Enter the path /home/ghpb-bin/node/data/keystore in order, and copy the account information file into the keystore folder.
 
 Hint: If you do not have permission to enter this directory, enter the command chmod 777 /home/ghpb-bin -R and visit again.
 
 (11)        Step 11 Create a new account
-              Enter ./ghpb --datadir node/data account new. Wait a moment and set the password for the new account as required. Enter again to come back to the new account address. The user needs to record the address.
 
-(12)       Step 12 Startup node
+            Enter ./ghpb --datadir node/data account new. Wait a moment and set the password for the new account as required. Enter again to come back to the new account address. The user needs to record the address.
+
+(12)        Step 12 Startup node
 **Startup one**: Enter **cd** */home/ghpb-bin/* to visit the ghpb-bin directory and continue to enter
 
 ```
@@ -93,7 +104,7 @@ Sudo ./ghpb --datadir node/data --networkid 100 --port 3004 --syncmode full --no
 
 ​            When the message "Welcome to the GHPB JavaScript console!" appears, the node is successfully started.
 
-(13)     Hint: The port number of the test bandwidth between nodes is the local ghpb port number plus 100; the local port (such as 3004) in the development node firewall must be open, the test bandwidth port can be closed. When the startup one is selected, if the user exits the remote server or the terminal is turned off, the node program will stop running.
+(13)        Hint: The port number of the test bandwidth between nodes is the local ghpb port number plus 100; the local port (such as 3004) in the development node firewall must be open, the test bandwidth port can be closed. When the startup one is selected, if the user exits the remote server or the terminal is turned off, the node program will stop running.
 
 **Startup two**: Enter **cd** */home/ghpb-bin/* to visit ghpb-bin directory, continue to enter
 
@@ -112,28 +123,33 @@ Sudo *./ghpb* attach http://127.0.0.1:8545
 ## 3. Example of executable file construction
 
 (1)     Step 1 determines program execution path
-                 Enter **sudo mkdir** */home/ghpb-bin* to create  program execution path in which /home/ghpb-bin can be changed to specified path
+
+        Enter **sudo mkdir** */home/ghpb-bin* to create  program execution path in which /home/ghpb-bin can be changed to specified path
 
 Switch to ROOT user: Enter su root and enter ROOT account password as prompted;
 
 (2)     Step 2 Select download path
-              Enter **cd** */home/* in which /home/ can be changed to specified path;
+
+        Enter **cd** */home/* in which /home/ can be changed to specified path;
 
 (3)     Step 3 Download HPB main network executable program
-              Enter **sudo git clone** <https://github.com/hpb-project/hpb-release>
+
+        Enter **sudo git clone** <https://github.com/hpb-project/hpb-release>
  If it says hpb-release already exists, enter the command: rm -rf hpb-release and before downloading hpb-release file.
 
 (4)     Step 4 Visit HPB main network executable program
-               Enter **cd** *hpb-release/* to visit the hpb-release directory, enter ls command to visit directory file, and see bin, config and README.md three files.
+
+        Enter **cd** *hpb-release/* to visit the hpb-release directory, enter ls command to visit directory file, and see bin, config and README.md three files.
 
 (5)     Step 5 Copy the creation file to execution path
-                Enter **cd** *config/* into the config directory and continue typing **sudo** **cp** gensis.json /home/ghpb-bin/, where /hone/gphb-bin/ is set for you Program execution path.
+
+        Enter **cd** *config/* into the config directory and continue typing **sudo** **cp** gensis.json /home/ghpb-bin/, where /hone/gphb-bin/ is set for you Program execution path.
 
 (6)     Step 6 Visit download path
 
-Enter **cd ..** and **cd** *bin/* to visit bin directory, then extract HPB main web program
+        Enter **cd ..** and **cd** *bin/* to visit bin directory, then extract HPB main web program
 
-Enter **sudo** **tar zxvf** *ghpb-vx.x.x.x.tar.gz* command to extract ghpb-v*x.x.x.x*.tar.gz file, in which *x.x.x.x* is the latest version number of the HPB software. 
+        Enter **sudo** **tar zxvf** *ghpb-vx.x.x.x.tar.gz* command to extract ghpb-v*x.x.x.x*.tar.gz file, in which *x.x.x.x* is the latest version number of the HPB software. 
 
  (7)     Step 7 Modify the file permission:
 
@@ -148,20 +164,22 @@ Enter sudo cp ghpb-vX.X.X.X/\ /home/ghpb-bin/, in which /home/ghpb-bin/ is the p
 ```
 
 (9)     Step 9 Initialize nodes
-          Enter **cd** */home/ghpb-bin/* to visit the program execution path; continue to enter **sudo** *./ghpb* **--datadir** *node/data* **init**  gensis.json, when "Successfully wrote genesis state database=chaindata" appears, continue the next step; in which /home/ghpb-bin/ is the program execution path set for you;
+
+        Enter **cd** */home/ghpb-bin/* to visit the program execution path; continue to enter **sudo** *./ghpb* **--datadir** *node/data* **init**  gensis.json, when "Successfully wrote genesis state database=chaindata" appears, continue the next step; in which /home/ghpb-bin/ is the program execution path set for you;
 
 (10)     Step 10 Export account
-            Export your account information file from HPB wallet, create a keystore, enter cd node/data/ and continue to enter mkdir keystore;
+         Export your account information file from HPB wallet, create a keystore, enter cd node/data/ and continue to enter mkdir keystore;
 
 ​            Enter ls to see the two files ghpb and keystore;
 
 (11)     Step 11 Import nodes
-            Visit the path /home/ghpb-bin/node/data/keystore in order, and copy the account information file into the keystore folder.
+         Visit the path /home/ghpb-bin/node/data/keystore in order, and copy the account information file into the keystore folder.
 
 ​            Hint: If you do not have permission to enter this directory, enter the command chmod 777 /home/ghpb-bin -R and re-enter.
 
 (12)     Step 12 Create new account
-             Enter *./ghpb* **--datadir** *node/data* **account new**, wait a moment to set password for the new account as prompt. Input again and return to the new account address. The user needs to record the address;
+
+         Enter *./ghpb* **--datadir** *node/data* **account new**, wait a moment to set password for the new account as prompt. Input again and return to the new account address. The user needs to record the address;
 
 (13)     Step 13 Startup node
 
