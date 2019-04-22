@@ -1,0 +1,80 @@
+
+## Quick Start on HPB Developer 
+
+### 1. What is HPB?
+
+Before developing HPB application, I would like to introduce HPB core chain. Please visit [What is HPB](https://open.hpb.io/#/about?id=8) for detail.
+
+### 2. How to get HPB code?
+
+The HPB code is already available. If you want to view HPB source code, please visit [Github](https://github.com/hpb-project).
+
+### 3. Introduction to HPB node
+
+From the perspective of developers, HPB nodes are divided into the maintenance node in main network running on the BOE board. There are 150 nodes in the first phase, and these nodes involves packaging block check of transaction. The rest are synchronized nodes commonly used by developers.
+
+For developers, usually they only need to synchronize nodes without BOE boards. The following article will describe how to set up developer nodes.
+
+### 4. HPB consensus election mechanism?
+
+If you want to delve into HPB code, please read the following article to have a brief understanding of  the HPB election consensus mechanism.
+[Description of HPB consensus election mechanism](https://open.hpb.io/#/about?id=7)
+
+### 5. How to maintain HPB high performance nodes?
+
+If you are HP nodes joining in HPB with the need for node installation and maintenance, please read the following articles:
+
+[HPB BOE100 Installation Manual](https://open.hpb.io/#/about?id=7)
+
+[HPB Node Server Security Upate Guide](https://open.hpb.io/#/about?id=7)
+
+[HPB MainNet User Manual](https://github.com/hpb-project/manual)
+
+### 6. How to connect to the HPB network?
+
+For developers' needs, we have prepared the following articles. You can create a developer node locally in accordance with any of the following documents. The developer nodes do not need a BOE board.
+
+[HPB Development Node Setup Guide](https://open.hpb.io/#/about?id=8)
+
+[How to Build HPB Sync-Nodes quickly by Docker](https://open.hpb.io/#/about?id=8)
+
+### 7. How to interact with HPB main network?
+
+- [Web3 JavaScript API](https://github.com/wgllele/web3_for_hpb) -  This is JavaScript SDK used to connect HPB nodes.
+- [JSON RPC API](https://open.hpb.io/#/about?id=9) -  This is JSON RPC 2.0 API interacting with HPB nodes. This API is mainly for [Web3 JavaScript API](https://github.com/wgllele/web3_for_hpb)
+- [HPB Web3j Java SDK](https://github.com/wgllele/web3-hpb).
+- Other SDK is developing.
+
+### 8.HPB smart contract?
+
+For ETH framework followed by HPB smart contracts, please refer to this article [HPB Dapps](https://open.hpb.io/#/about?id=9) for further information.
+
+### 9. How to build a HPB private chain
+
+It is very convenient if you want to create a private chain by using HPB codes and develop DAPP on it, we have prepared this article for you.
+
+[HPB Private Chain Build Tutorial](https://open.hpb.io/#/about?id=9), please refer it to buld your exclusive development environment.
+
+### 10.HPB DAPP Case
+
+We would try our best to provide more development cases for reference. The development document is continously composed. Thanks for your patience!
+
+E.g: Java best development practice
+E.g: JS best development practice
+
+If you are interested, please join our team and visit our developer [forum](http://blockgeek.org/c/hpb).
+
+### 11. Wallet development series
+
+Now HPB developers have prepared a series of articles on[How to develop HPB Wallet](https://open.hpb.io/#/about?id=6). Please click this link if you are interested!
+
+### 12. How to join HPB test chain?
+
+The test chain is in deployment. Thanks for your patience!
+
+### 13.HPB developer bounty system
+
+Now HPB is inviting community developers to join us in order to jointly maintain HPB codes. The developer Bounty system has been released, and you can develop various plugins, such as Ruby SDK, C++ SDK, Remix plugin, etc. It also provides technical support and generous development bonus, please visit [HPB Bounty system](https://www.hpb.io/bounty).
+
+Welcome on board of the blockchain trip. We need you!
+
