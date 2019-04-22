@@ -3,7 +3,7 @@
 
 ### 1. What is HPB?
 
-Before developing HPB application, I would like to introduce HPB core chain. Please visit [What is HPB](https://open.hpb.io/#/about?id=8) for detail.
+Before developing HPB application, I would like to introduce HPB core chain. Please visit [What is HPB](https://github.com/hpb-project/manual/wiki/What-is-HPB) for detail.
 
 ### 2. How to get HPB code?
 
