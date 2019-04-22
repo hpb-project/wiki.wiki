@@ -15,13 +15,13 @@ HPB consensus algorithm divides the blockchain system into four different types 
 
 ​                                                                       Figure 1: Description of system role
 
-- 客户端：Clients: responsible for the formation, check, and other business processing of transactions. The client is the medium for direct communication between the users. The client here represents the exchange, Dapp [4] program, wallet, etc.
+- Clients: responsible for the formation, check, and other business processing of transactions. The client is the medium for direct communication between the users. The client here represents the exchange, Dapp [4] program, wallet, etc.
 
-- 同步节点：Synchronization nodes: mainly responsible for real-time synchronization of data in the main network for interactive use by clients.
+- Synchronization nodes: mainly responsible for real-time synchronization of data in the main network for interactive use by clients.
 
-- 候选节点：Candidate nodes: are selected by community voting. Candidate nodes and high-performance nodes are periodically replaced based on real-time performance (such as bandwidth, currency, number of votes). Candidate node does not generate blocks and are mainly responsible for assisting high-performance nodes to promote blocks and transactions.
+- Candidate nodes: are selected by community voting. Candidate nodes and high-performance nodes are periodically replaced based on real-time performance (such as bandwidth, currency, number of votes). Candidate node does not generate blocks and are mainly responsible for assisting high-performance nodes to promote blocks and transactions.
 
-- 高性能节点：High-performance nodes: mainly solidify transactions into blocks. High-performance nodes conduct mining rotations in the cycle according to the hardware random numbers.
+- High-performance nodes: mainly solidify transactions into blocks. High-performance nodes conduct mining rotations in the cycle according to the hardware random numbers.
 
   
 
@@ -38,10 +38,10 @@ The election of candidate nodes is automatically completed by smart contracts, w
 
 The election of high-performance nodes is accomplished by the automatic elections of historical data in the blocks. The election indicators include: the number of voting Pv in the real time, the amount of currency held Pb in the real time, and the bandwidth factor Pn. The number of vote is directly obtained by calling smart contracts, the number of coins held by candidate nodes is directly obtained by checking  local databases, and the bandwidth data is obtained by the statistics of block data (in specific, the system automatically backtracks blocks to obtain the average bandwidth of nearest 2000 zones carried in the blocks).
 
-Weighted formula   
-$$
+Weighted formula  
+
 Ri = Vi*Pv + bi*Pb + ni*Pn
-$$
+
 Through the calculation of the above formula, the high-performance node list is finally selected. The random number sequence of the hardware determines the block-out priority order of the high-performance list, and the randomness guarantees the unpredictability of the priority of the high-performance nodes. The hardware random numbers of all high-performance nodes use the same random algorithm, and the initial values are the same, ensuring that the random values obtained by each round are consistent. At the same time, the frequency of calling random values is limited so that subsequent random values cannot be predicted.
 
 ![1548747798036](https://github.com/loushl/pic/blob/master/random.png?raw=true)
