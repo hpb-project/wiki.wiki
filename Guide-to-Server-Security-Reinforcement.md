@@ -611,6 +611,6 @@ Twitter: \@HPBGlobal
 Reddit: r/HPBGlobal
 
 [1]: https://github.com/hpb-project/systemcheck
-[2]: http://blockgeek.org/c/hpb
+[2]: http://blockgeek.com/c/hpb
 [3]: http://www.hpb.io/
 [4]: https://t.me/hpbglobal
