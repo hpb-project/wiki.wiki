@@ -18,15 +18,14 @@ For developers, usually they only need to synchronize nodes without BOE boards. 
 ### 4. HPB consensus election mechanism?
 
 If you want to delve into HPB code, please read the following article to have a brief understanding of  the HPB election consensus mechanism.
-[Description of HPB consensus election mechanism](https://open.hpb.io/#/about?id=7)
+[Description of HPB consensus election mechanism](https://github.com/hpb-project/manual/wiki/HPB-Consensus-Algorithm-Election-Mechanism)
 
 ### 5. How to maintain HPB high performance nodes?
 
 If you are HP nodes joining in HPB with the need for node installation and maintenance, please read the following articles:
 
-[HPB BOE100 Installation Manual](https://open.hpb.io/#/about?id=7)
 
-[HPB Node Server Security Upate Guide](https://open.hpb.io/#/about?id=7)
+[HPB Node Server Security Upate Guide](https://github.com/hpb-project/manual/wiki/Guide-to-Server-Security-Reinforcement)
 
 [HPB MainNet User Manual](https://github.com/hpb-project/manual)
 
@@ -34,9 +33,9 @@ If you are HP nodes joining in HPB with the need for node installation and maint
 
 For developers' needs, we have prepared the following articles. You can create a developer node locally in accordance with any of the following documents. The developer nodes do not need a BOE board.
 
-[HPB Development Node Setup Guide](https://open.hpb.io/#/about?id=8)
+[HPB Development Node Setup Guide](https://github.com/hpb-project/manual/wiki/HPB-Development-Node-Construction-Guild)
 
-[How to Build HPB Sync-Nodes quickly by Docker](https://open.hpb.io/#/about?id=8)
+[How to Build HPB Sync-Nodes quickly by Docker](https://github.com/hpb-project/manual/wiki/How-to-build-HPB-full-nodes-in-a-quick-manner-through-docker)
 
 ### 7. How to interact with HPB main network?
 
@@ -47,26 +46,26 @@ For developers' needs, we have prepared the following articles. You can create a
 
 ### 8.HPB smart contract?
 
-For ETH framework followed by HPB smart contracts, please refer to this article [HPB Dapps](https://open.hpb.io/#/about?id=9) for further information.
+For ETH framework followed by HPB smart contracts, please refer to this article [HPB Dapps](https://github.com/hpb-project/manual/wiki/HPB-Dapps) and [HPB Smart contract](https://github.com/hpb-project/manual/wiki/HPB-Smart-Contracts-Extended-Doc)for further information.
 
 ### 9. How to build a HPB private chain
 
 It is very convenient if you want to create a private chain by using HPB codes and develop DAPP on it, we have prepared this article for you.
 
-[HPB Private Chain Build Tutorial](https://open.hpb.io/#/about?id=9), please refer it to buld your exclusive development environment.
+[HPB Private Chain Build Tutorial](https://github.com/hpb-project/manual/wiki/HPB-Private-Chain-Building-Guide), please refer it to buld your exclusive development environment.
 
 ### 10.HPB DAPP Case
 
 We would try our best to provide more development cases for reference. The development document is continously composed. Thanks for your patience!
 
-E.g: Java best development practice
-E.g: JS best development practice
+E.g: [Java best development practice](https://github.com/hpb-project/manual/wiki/Best-Practice-of-HPB-Main-Network-Access-Java-Version)
+E.g: [JS best development practice](https://github.com/hpb-project/manual/wiki/Best-Practice-of-Accessing-HPB-Main-Network-in-JS-version)
 
 If you are interested, please join our team and visit our developer [forum](http://blockgeek.org/c/hpb).
 
 ### 11. Wallet development series
 
-Now HPB developers have prepared a series of articles on[How to develop HPB Wallet](https://open.hpb.io/#/about?id=6). Please click this link if you are interested!
+Now HPB developers have prepared a series of articles on[How to develop HPB Wallet](https://github.com/hpb-project/manual/wiki/An-Introduction-to-HPB-Wallet). Please click this link if you are interested!
 
 ### 12. How to join HPB test chain?
 
