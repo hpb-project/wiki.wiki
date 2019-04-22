@@ -40,13 +40,13 @@ For developers' needs, we have prepared the following articles. You can create a
 ### 7. How to interact with HPB main network?
 
 - [Web3 JavaScript API](https://github.com/wgllele/web3_for_hpb) -  This is JavaScript SDK used to connect HPB nodes.
-- [JSON RPC API](https://open.hpb.io/#/about?id=9) -  This is JSON RPC 2.0 API interacting with HPB nodes. This API is mainly for [Web3 JavaScript API](https://github.com/wgllele/web3_for_hpb)
+- [JSON RPC API](https://github.com/hpb-project/manual/wiki/JSON-RPC-API-Index) -  This is JSON RPC 2.0 API interacting with HPB nodes. This API is mainly for [Web3 JavaScript API](https://github.com/wgllele/web3_for_hpb)
 - [HPB Web3j Java SDK](https://github.com/wgllele/web3-hpb).
 - Other SDK is developing.
 
 ### 8.HPB smart contract?
 
-For ETH framework followed by HPB smart contracts, please refer to this article [HPB Dapps](https://github.com/hpb-project/manual/wiki/HPB-Dapps) and [HPB Smart contract](https://github.com/hpb-project/manual/wiki/HPB-Smart-Contracts-Extended-Doc)for further information.
+For ETH framework followed by HPB smart contracts, please refer to this article [HPB Dapps](https://github.com/hpb-project/manual/wiki/HPB-Dapps) and [HPB Smart Contract Extended Doc](https://github.com/hpb-project/manual/wiki/HPB-Smart-Contracts-Extended-Doc)for further information.
 
 ### 9. How to build a HPB private chain
 
