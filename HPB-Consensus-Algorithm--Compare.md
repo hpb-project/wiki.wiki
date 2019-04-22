@@ -40,7 +40,7 @@ The election of high-performance nodes is accomplished by the automatic election
 
 Weighted formula  
 
-Ri = Vi*Pv + bi*Pb + ni*Pn
+Ri = Vi * Pv + bi * Pb + ni * Pn
 
 Through the calculation of the above formula, the high-performance node list is finally selected. The random number sequence of the hardware determines the block-out priority order of the high-performance list, and the randomness guarantees the unpredictability of the priority of the high-performance nodes. The hardware random numbers of all high-performance nodes use the same random algorithm, and the initial values are the same, ensuring that the random values obtained by each round are consistent. At the same time, the frequency of calling random values is limited so that subsequent random values cannot be predicted.
 
