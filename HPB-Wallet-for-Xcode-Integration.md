@@ -82,6 +82,6 @@ Enter pod search after completion of delete.
 With the web3swift library installed, we will explain how to create an HPB Wallet.
 
 [3]: http://www.code4app.com/article/cocoapods-install-usage
-[image-1]: https://upload-images.jianshu.io/upload_images/4249667-d61eebceb60da583.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/800
+[image-1]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/1-EN.png?raw=true
 [image-2]: https://upload-images.jianshu.io/upload_images/4249667-df584573b1e6aa09.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/800
 [image-3]: https://upload-images.jianshu.io/upload_images/4249667-e20a6580e6a21d4a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/800
