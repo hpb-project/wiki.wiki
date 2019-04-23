@@ -67,7 +67,7 @@ Based on high-performance HPB backbone, transfers on HPB Wallet can be recognize
 
 Now that we are clear on the basic concepts, the next article will be focused on how to develop a wallet on the HPB main web. 
 
-[image-1]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/1-EN.png?raw=true
+[image-1]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/w1-EN.PNG?raw=true
 [image-2]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/2-EN.PNG?raw=true
 [image-3]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/3-EN.PNG?raw=true
 [image-4]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/4-EN.PNG?raw=true
