@@ -37,7 +37,7 @@
 - [Generating-Mnemonics-for-HPB Wallet](https://github.com/hpb-project/manual/wiki/Generating-Mnemonics-for-HPB)
 - [HPB-Wallet-and-Middleware-Interface](https://github.com/hpb-project/manual/wiki/HPB-Wallet-and-Middleware-Interface)
 
-**HPB Mainnet/TestNet entry**
+**HPB Mainnet/TestNet Entry**
 
 - [HPB-Development-Node-Construction-Guild](https://github.com/hpb-project/manual/wiki/HPB-Development-Node-Construction-Guild)
 - [Guide-to-Server-Security-Reinforcement](https://github.com/hpb-project/manual/wiki/Guide-to-Server-Security-Reinforcement)
