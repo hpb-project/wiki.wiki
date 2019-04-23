@@ -46,13 +46,16 @@ A HPB Wallet is a decentralized wallet, used to store HPB assets. Now, HPB walle
 
 One can can view his current HPB assets as well as collection and transfer records on the home page of his HPB wallet. 
 
-![转账交易][image-1]
+![exchange][image-1]
+![transfer][image-2]
 
 HPB Wallet provides users with the ability to manage multiple wallets. Users can create multiple wallets or import wallets.
-![钱包管理][image-2]
+![wallet management][image-3]
+![wallet import][image-4]
 
 HPB Wallet provides a convenient way to move Ethereum's HPB and gives users the right to vote for high-performance nodes in his mind.
-![未命名\_meitu\_3.jpg][image-3]
+![mapp][image-5]
+![vote][image-6]
 
 
 
@@ -64,6 +67,10 @@ Based on high-performance HPB backbone, transfers on HPB Wallet can be recognize
 
 Now that we are clear on the basic concepts, the next article will be focused on how to develop a wallet on the HPB main web. 
 
-[image-1]: https://upload-images.jianshu.io/upload_images/4249667-1a198b75fe240188.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/600
-[image-2]: https://upload-images.jianshu.io/upload_images/4249667-3081aa4ca61e4a19.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/600
-[image-3]: https://upload-images.jianshu.io/upload_images/4249667-a787d32099af8cfe.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/600
+[image-1]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/1-EN.PNG?raw=true
+[image-2]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/2-EN.PNG?raw=true
+[image-3]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/3-EN.PNG?raw=true
+[image-4]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/4-EN.PNG?raw=true
+[image-5]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/5-EN.PNG?raw=true
+[image-6]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/6-EN.PNG?raw=true
+
