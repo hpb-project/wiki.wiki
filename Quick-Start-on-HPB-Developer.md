@@ -59,6 +59,7 @@ It is very convenient if you want to create a private chain by using HPB codes a
 We would try our best to provide more development cases for reference. The development document is continously composed. Thanks for your patience!
 
 E.g: [Java best development practice](https://github.com/hpb-project/manual/wiki/Best-Practice-of-HPB-Main-Network-Access-Java-Version)
+
 E.g: [JS best development practice](https://github.com/hpb-project/manual/wiki/Best-Practice-of-Accessing-HPB-Main-Network-in-JS-version)
 
 If you are interested, please join our team and visit our developer [forum](http://blockgeek.org/c/hpb).
