@@ -1,2 +1,1 @@
-HPB Foundation
-hpb.io
+[HPB Foundation](hpb.io)
