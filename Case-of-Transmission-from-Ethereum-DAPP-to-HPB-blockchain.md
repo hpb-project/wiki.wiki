@@ -190,7 +190,7 @@ private static final int WEB3J_TIMEOUT = 800;
 
                                     String contractAddress=hpbTokenDeploy.getContractAddress();
 
-                                    log.info("发布智能合约成功，合约地址为："+contractAddress);
+                                    log.info("publish the smart contract："+contractAddress);
 
                                     HPBToken hpbToken = HPBToken.load(contractAddress, admin, transactionManager, gasPrice, gasLimit);
 
@@ -330,10 +330,10 @@ Any contract coding based on Ethereum blockchain Dapp can be smoothly transmitte
 
 [1]: https://etherscan.io/tokens
 [2]: https://remix.ethereum.org/#optimize=true&version=soljson-v0.4.11+commit.68ef5810.js
-[image-1]: http://assets.wangxiaoming.com/image/ETHDapp_transfer_0.png
-[image-2]: http://assets.wangxiaoming.com/image/ETHDapp_transfer_1.png
-[image-3]: http://assets.wangxiaoming.com/image/ETHDapp_transfer_2.png
-[image-4]: http://assets.wangxiaoming.com/image/ETHDapp_transfer_3.png
-[image-5]: http://assets.wangxiaoming.com/image/ETHDapp_transfer_4.png
-[image-6]: http://assets.wangxiaoming.com/image/ETHDapp_transfer_5.png
+[image-1]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/smartcontract.png?raw=true
+[image-2]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/ETHDapp_transfer_1.png?raw=true
+[image-3]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/ETHDapp_transfer_2.png?raw=true
+[image-4]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/ETHDapp_transfer_3.png?raw=true
+[image-5]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/ETHDapp_transfer_4.png?raw=true
+[image-6]: https://github.com/BlockGeekOrg/blockchain-courses/blob/master/ETHDapp_transfer_5.png?raw=true
 
