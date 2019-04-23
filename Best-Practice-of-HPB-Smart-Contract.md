@@ -157,14 +157,14 @@ Open online compiler or local editor for solidity smart contract:
 
 Paste the code into the editor and select the compile version in the compiler as specified in the contract code.
 
-   ![](http://assets.wangxiaoming.com/image/ETHDapp_transfer_4.png) 
+   ![](https://github.com/BlockGeekOrg/blockchain-courses/blob/master/ETHDapp_transfer_4.png?raw=true) 
 
 ### 2.3.2 Recompile ERC20 Token source code
 
 Recompile the ERC20 source code, then copy the ABI data of compiled code to prepare for subsequent deployment to HPB main chain.
 Click for detail
 
-   ![](http://assets.wangxiaoming.com/image/ETHDapp_transfer_5.png) 
+   ![](https://github.com/BlockGeekOrg/blockchain-courses/blob/master/ETHDapp_transfer_5.png?raw=true) 
 
 ### 2.3.3 Issue contract to HPB main chain
 
