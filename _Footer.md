@@ -1,1 +1,1 @@
-<center>[HPB Foundation](hpb.io)</center>
+[HPB Foundation](hpb.io)
