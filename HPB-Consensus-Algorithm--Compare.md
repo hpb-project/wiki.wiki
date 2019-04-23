@@ -11,7 +11,7 @@ The traditional POA mode runs on trusted nodes, meaning each nodes trust each ot
 ## 1.1  Role description
 
 HPB consensus algorithm divides the blockchain system into four different types of roles, clients, synchronization nodes, candidate nodes and high-performance nodes. As is shown in the following Figure 1, all candidate nodes are directly connected with high-performance nodes to reduce the discovery time of neighbor in P2P network. The synchronization nodes are connected with several candidate nodes or high-performance nodes, and the clients are directly connected with synchronization nodes. Synchronization nodes do not participate in the maintenance of blockchain system. We describe the main function of each role as follows:
-![1548746934831](https://github.com/loushl/pic/blob/master/roles.png?raw=true)
+![1548746934831](https://github.com/loushl/pic/blob/master/roles_eng.png?raw=true)
 
 ​                                                                       Figure 1: Description of system role
 
@@ -28,7 +28,7 @@ HPB consensus algorithm divides the blockchain system into four different types 
 ## 1.2 Workflow
 
  The overall process of the HPB algorithm works is shown in Figure 1. The community elects the optimal candidate nodes through smart contract. Candidate nodes elect high-performance nodes group in the next round based on block historical indicators (bandwidth, currency, day voting results, etc.). High-performance nodes group is responsible for generating blocks and winning system rewards.
-![1548747436648](https://github.com/loushl/pic/blob/master/scheme.png?raw=true)
+![1548747436648](https://github.com/loushl/pic/blob/master/scheme_eng.png?raw=true)
 
 Figure 2 Overall design plan of HPB algorithm
 
