@@ -1,4 +1,4 @@
-# Generating Mnemonics 
+
 
 ## 1 BIP32, BIP39, BIP44
 
