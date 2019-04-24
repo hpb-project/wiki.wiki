@@ -1,4 +1,4 @@
-### HPB Gas Mechanism
+
 
 Introduction: This document is based on version [hpb-1.0.2.3](https://github.com/hpb-project). Since it involves transaction cost when it comes to transfer transaction and smart contract calculation, this article mainly introduces HPB Gas mechanism.
 
