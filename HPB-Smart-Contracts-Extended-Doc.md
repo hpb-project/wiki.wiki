@@ -1,4 +1,4 @@
-## Contracts and Transactions Extended Doc
+
 
 This article is an effective supplement to the development of HPB DAPP. The virtual machines used by HPB are consistent with the EVM used by Ethereum. Therefore, if one knows the process of ETH development well, he is readily able to develop HPB contract code. The differences between  HPB and ETH lie in the underlying consensus algorithm and network structure. Besides, in order to optimize TPS, HPB specifically developed BOE boards to accelerate computing and consensus formation.
 
