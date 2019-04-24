@@ -1,4 +1,4 @@
-## Solidity Language Extended Reading
+
 
 Solidity is a kind of high-level smart contract language operating on HPB main chain -- virtual machine (EVM). This language is first widely used on Ethereum main chain. Now almost all blockchain projects support Solidity language and HPB also perfectly supports this high-level language.
 
