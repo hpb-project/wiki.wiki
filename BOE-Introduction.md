@@ -1,4 +1,4 @@
-# An Introduction to BOE Functionalities
+
 
 “BOE” is an abbreviation for “blockchain offload engine”. It makes use of the concurrent processing capability of FPGA to accelerate transactions and block processing on blockchain nodes.  HPB’s prometheus corresponds deeply with pseudo-random sequences of BOE to ensure that nodes in the network can operate quickly, stably and safely. The following is a detailed introduction to the BOE workflow from two aspects: transaction check and pseudo-random sequence. 
 
