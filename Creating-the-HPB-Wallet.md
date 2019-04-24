@@ -1,4 +1,4 @@
-# Creating the Wallet
+
 
 ## 1 Basic Concepts
 
