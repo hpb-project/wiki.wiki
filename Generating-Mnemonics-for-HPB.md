@@ -3,7 +3,7 @@
 ## 1 BIP32, BIP39, BIP44
 
 - BIP32: Hierarchical Deterministic wallet (short for "HD Wallet") can be defined as a system which can generate a tree structure from a single seed to store multiple sets of keypairs (private and public keys). The advantage is that it can be easily backed up and transferred to other compatible devices (for the seed is all that’s needed across devices). Besides hierarchical permission control can be achieved with such a design.
-- BIP39: The seed is represented by a single word that is easy to remember and write, usually composed of 12 letters or digits. This is called mnemonic code (phrase), or “助记词”or “助记码” in Chinese. For example:
+- BIP39: The seed is represented by a single word that is easy to remember and write, usually composed of 12 letters or digits. This is called mnemonic code (phrase). For example:
 
 `rose rocket invest real refuse margin festival danger anger border idle brown`
 
