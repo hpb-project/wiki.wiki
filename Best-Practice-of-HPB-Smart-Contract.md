@@ -1,4 +1,4 @@
-# Best Practice of HPB Smart Contract 
+
 
 # 1 Overview
 
