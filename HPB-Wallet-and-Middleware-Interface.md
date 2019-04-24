@@ -1,4 +1,4 @@
-# HPB Wallet and Middleware Interface
+
 
 In order to facilitate developers in HPB wallet development and usage, a general API interface introduction is prepared by HPB wallet developers.
 
