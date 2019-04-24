@@ -1,4 +1,4 @@
-# HPB Development Node Construction Guild
+
 
 Introduction: The first problem that community developers faces when developing HPB DAPP is gaining access to HPB main network. This article, based on Ubuntu 16.04, introduces the building of development nodes. The development nodes are equivalent to light nodes, which can initiate transactions and synchronize blocks. But they are not entitled to election among candidate nodes or high-performance nodes, nor can they generate blocks. They can be used as access nodes to DAPP applications.
 
