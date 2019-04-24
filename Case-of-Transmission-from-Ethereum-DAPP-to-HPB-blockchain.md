@@ -1,4 +1,4 @@
-## Case of Transmission from Ethereum DAPP to HPB blockchain
+
 
 ### 1 Overview
 
