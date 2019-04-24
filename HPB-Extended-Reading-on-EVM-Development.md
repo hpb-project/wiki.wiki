@@ -1,4 +1,4 @@
-## HPB Extended Reading on EVM Development
+
 
 As an extended reading material,  this article ntends to introduce the basics of HPB development. When coding with Solidity, one needs to understand the project from the perspective of a developer, so as to generate contracts and DAPPs. 
 
