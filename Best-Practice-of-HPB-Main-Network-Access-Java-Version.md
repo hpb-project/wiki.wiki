@@ -1,4 +1,4 @@
-# Best Practice of HPB Main Network Access Java Version (Java-based SDK)
+
 
 ## 1 Preparation
 
