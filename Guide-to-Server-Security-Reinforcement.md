@@ -1,4 +1,4 @@
-# **Guide to Server Security Reinforcement  V0.3**
+-- V0.3
 
 | Version number | Revision time | Revision content                       |
 | :------------: | :-----------: | :------------------------------------- |
