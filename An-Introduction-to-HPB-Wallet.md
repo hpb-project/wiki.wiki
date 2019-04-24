@@ -1,4 +1,4 @@
-# An Introduction to HPB Wallet
+
 
 ## 1 Basic Concept of Decentralized Wallet
 
