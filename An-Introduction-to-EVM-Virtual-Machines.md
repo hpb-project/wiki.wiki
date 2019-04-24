@@ -1,4 +1,4 @@
-## An Introduction to EVM Virtual Machines
+
 
 The virtual machine used in HPB is the same as that in ETH, therefore one needs to first and foremost understand the concept of the virtual machine before he/she sets out to develop the HPB contract. A virtual machine is a complete computer system that is software-simulated, that has full hardware system functionalities and that runs in an isolated environment. Examples of a virtual machine would be virtualized physical machine VMware, Java virtual machines, etc. EVM (Ethereum Virtual Machine) is a code-running environment built on Ethereum blockchain, whose main role is to handle smart contracts within the Ethereum system. 
 
