@@ -1,4 +1,4 @@
-# JSON RPC API Index
+
 
 ## JSON RPC API
 
