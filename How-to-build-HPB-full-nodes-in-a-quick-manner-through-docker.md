@@ -1,4 +1,4 @@
-### How to build HPB full nodes in a quick manner through docker
+
 
 ##### Step 0 Switch to root user
 
