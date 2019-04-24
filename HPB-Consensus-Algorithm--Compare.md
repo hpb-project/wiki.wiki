@@ -1,4 +1,4 @@
-# Introduction to HPB Consensus Algorithm 
+
 
 # 1 General introduction
 
