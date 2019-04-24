@@ -1,4 +1,4 @@
-## How to Write a Contract (Extended Reading)
+
 
 Smart contracts exist in the blockchain in a blockchain-specific binary format (i.e.: the Ethernet virtual machine (= EVM) bytecode). However, the contracts themselves are usually written in higher-level languages, such as Solidity, which is then compiled into bytecode to be uploaded to the blockchain. 
 
