@@ -1,5 +1,4 @@
-
-## Quick Start on HPB Developer 
+ 
 
 ### 1. What is HPB?
 
