@@ -1,4 +1,4 @@
-## HPB Contract Development Tool--Remix Extended Reading
+
 
   A good development tool is a must if the developer uses Solidity language to develop contract. This article gives you a brief introduction to Remix.
 
