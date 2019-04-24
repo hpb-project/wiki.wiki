@@ -1,4 +1,4 @@
-## Description of HPB Consensus Algorithm Election Mechanism
+
 
 ### Introduction
 
