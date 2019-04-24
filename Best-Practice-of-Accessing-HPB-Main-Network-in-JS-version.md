@@ -1,4 +1,3 @@
-# Best Practice of Accessing HPB Main Network in JS version
 
 ## 1 Preparation
 
