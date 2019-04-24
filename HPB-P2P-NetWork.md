@@ -1,4 +1,4 @@
-# Introduction to P2P Network in HPB Main Network 
+
 
 ## 1 Introduction to P2P network
 
