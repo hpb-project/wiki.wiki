@@ -1,4 +1,4 @@
-## RLP Agreement Extended Reading
+
 
 This article is an extended reading to HPB repository. RLP coding is the main method in serializing data. This article introduces the main rules and principle analysis for RLP coding. RLP coding is more efficient in processing data, especially when uniformly using length and type as prefix. In fact, RLP is a structured extension based on ASCII encoding, which is a very compact structured coding scheme and can represent both the length and types.
 
