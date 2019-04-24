@@ -1,5 +1,4 @@
 
-## HPB Developer Ecological Incentive Scheme
 
 ### What is the ecological blueprint for HPB ?
 
