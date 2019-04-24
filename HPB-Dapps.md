@@ -1,4 +1,3 @@
-# HPB Dapps
 
 First of all, Dapp is a service which originally runs on ETH. Now most public chains, including HPB, are compatible with this service. DAPP enables direct interaction between end-users and providers (for instance, connecting buyers and sellers in markets, as well as asset owners and stores in file storage). HPB Dapps typically use Javascript API to interact with users via an HTML/Javascript Web application, so as to communicate with the whole HPB blockchain. HPB Dapps typically have their own set of related contracts on the blockchain to encode business logic and allow persistent storage of its critical consensus state. Keep in mind that due to the computational redundancy on the HPB network, the cost of performing GAS is always higher than when it is performed on a private execution chain. This motivates dapp developers to limit the amount of lines of code they execute and the amount of data they store on the blockchain.
 
