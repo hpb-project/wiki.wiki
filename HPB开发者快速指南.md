@@ -96,7 +96,7 @@ E.g: [以太坊DAPP到HPB区块链的平滑迁移案例](https://github.com/hpb-
 
 ### 13.HPB开发者Bounty系统
 
-现在HPB正在邀请社区开发者加入我们的行列，共同维护HPB代码，现在已经release了开发者Bounty系统，你可以开发各种插件，例如 Ruby SDK, C++ SDK,Remix plugin等，同时会提供技术支持和丰厚的开发奖励，请访问[HPB Bounty 系统](https://www.hpb.io/bounty).
+现在HPB正在邀请社区开发者加入我们的行列，共同维护HPB代码，现在已经release了开发者Bounty系统，你可以开发各种插件，例如 Ruby SDK, C++ SDK,Remix plugin等，同时会提供技术支持和丰厚的开发奖励，请访问 [HPB Bounty 系统](https://www.hpb.io/bounty).
 
 
 
