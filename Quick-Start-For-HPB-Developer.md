@@ -23,6 +23,7 @@ If you want to delve into HPB code, please read the following article to have a 
 
 If you are HP nodes joining in HPB with the need for node installation and maintenance, please read the following articles:
 
+[]()
 
 [HPB Node Server Security Upate Guide](https://github.com/hpb-project/manual/wiki/Guide-to-Server-Security-Reinforcement)
 
@@ -61,11 +62,19 @@ E.g: [Java best development practice](https://github.com/hpb-project/manual/wiki
 
 E.g: [JS best development practice](https://github.com/hpb-project/manual/wiki/Best-Practice-of-Accessing-HPB-Main-Network-in-JS-version)
 
+E.g: [Case of Transmission from Ethereum DAPP to HPB blockchain](https://github.com/hpb-project/wiki/wiki/Case-of-Transmission-from-Ethereum-DAPP-to-HPB-blockchain)
+
 If you are interested, please join our team and visit our developer [forum](http://blockgeek.org/c/hpb).
 
 ### 11. Wallet development series
 
-Now HPB developers have prepared a series of articles on[How to develop HPB Wallet](https://github.com/hpb-project/manual/wiki/An-Introduction-to-HPB-Wallet). Please click this link if you are interested!
+Now HPB developers have prepared a series of articles,please click this link if you are interested!
+
+- [An-Introduction-to-HPB-Wallet](https://github.com/hpb-project/manual/wiki/An-Introduction-to-HPB-Wallet)
+- [HPB-Wallet-for-Xcode-Integration](https://github.com/hpb-project/manual/wiki/HPB-Wallet-for-Xcode-Integration)
+- [Creating-the-HPB-Wallet](https://github.com/hpb-project/manual/wiki/Creating-the-HPB-Wallet)
+- [Generating-Mnemonics-for-HPB Wallet](https://github.com/hpb-project/manual/wiki/Generating-Mnemonics-for-HPB)
+- [HPB-Wallet-and-Middleware-Interface](https://github.com/hpb-project/manual/wiki/HPB-Wallet-and-Middleware-Interface)
 
 ### 12. How to join HPB test chain?
 
