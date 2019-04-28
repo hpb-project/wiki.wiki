@@ -21,7 +21,7 @@ Specific language introduction and learning introduction are illustrated in the 
 
 Supports smart contract development IDE, enables quick deployment of testing smart contract in browser, and supports Solidity language.
 Access and use address:
-<http://remix.ethereum.org>
+<http://remix.ethereum.org> or <http://remix.hpb.io>
 
 ### 1.2.3 HPB main link access guide
 
@@ -174,7 +174,7 @@ There are two ways to issue contract to the HPB main chain. One is through the o
 
 Please read "best practice of HPB main network JAVA version to publish smart contract guide via JAVA SDK". 
 
-Article link: <http://192.168.1.1> Please refer to this article Java Best Practice.
+Article link: <http://192.168.1.1> Please refer to this article [Java Best Practice](https://github.com/hpb-project/wiki/wiki/Best-Practice-of-HPB-Main-Network-Access-Java-Version).
 
 Demo project code download address: <https://github.com/loglos/web3-hpb-test.git>
 
