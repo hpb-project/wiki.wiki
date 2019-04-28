@@ -18,7 +18,7 @@ Solidity是一种开源的智能合约高级语言，可以运行支持开源的
 
 支持智能合约开发IDE，可以在浏览器中快速部署测试智能合约，支持Solidity语言。
 访问和使用地址：
-<http://remix.ethereum.org>
+<http://remix.ethereum.org> 或者 <http://remix.hpb.io/>
 
 ### 1.2.3 HPB主链接入指导
 
