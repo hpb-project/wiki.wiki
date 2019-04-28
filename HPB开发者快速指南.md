@@ -23,8 +23,6 @@ HPB代码已经开放，如若您想查看HPB源码，请登陆[Github](https://
 
 加入您是HPB的HP节点，对于对于节点的安装维护有需求，请看这几篇文章:
 
-[HPB BOE100 Installation Manual](https://github.com/hpb-project/go-hpb/wiki/HPB-BOE-100-Installation-Guide)
-
 [HPB 节点服务器加固指南](https://github.com/hpb-project/wiki/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AE%89%E5%85%A8%E5%8A%A0%E5%9B%BA%E6%8C%87%E5%8D%97)
 
 [HPB主网用户手册](https://github.com/hpb-project/manual)
