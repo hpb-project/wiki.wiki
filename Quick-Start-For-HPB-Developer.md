@@ -84,5 +84,5 @@ The test chain is in deployment. Thanks for your patience!
 
 Now HPB is inviting community developers to join us in order to jointly maintain HPB codes. The developer Bounty system has been released, and you can develop various plugins, such as Ruby SDK, C++ SDK, Remix plugin, etc. It also provides technical support and generous development bonus, please visit [HPB Bounty system](https://www.hpb.io/bounty).
 
-Welcome on board of the blockchain trip. We need you!
+Welcome on board of the blockchain trip!
 
