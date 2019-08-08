@@ -13,7 +13,7 @@
 - [HPB-JSON-RPC-API-Index](https://github.com/hpb-project/manual/wiki/JSON-RPC-API-Index)
 - [RLP-Agreement-Extended-Reading](https://github.com/hpb-project/manual/wiki/RLP-Agreement-Extended-Reading)
 - [Interface-of-HPB-hardware-random-number-generator](https://github.com/hpb-project/wiki/wiki/Interface-of-HPB-hardware-random-number-generator)
-- HPB-hardware-random-number-service](https://github.com/hpb-project/wiki/wiki/HPB-hardware-random-number-service)
+- [HPB-hardware-random-number-service](https://github.com/hpb-project/wiki/wiki/HPB-hardware-random-number-service)
 
 **HPB Dapp Development**
 
