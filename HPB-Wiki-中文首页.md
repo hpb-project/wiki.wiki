@@ -21,7 +21,8 @@
 - [HPB主网P2P网络介绍](https://github.com/hpb-project/wiki/wiki/HPB%E4%B8%BB%E7%BD%91P2P%E7%BD%91%E7%BB%9C%E4%BB%8B%E7%BB%8D)
 - [JSON RPC API 索引](https://github.com/hpb-project/wiki/wiki/JSON-RPC-API-%E7%B4%A2%E5%BC%95)
 - [RLP协议扩展阅读](https://github.com/hpb-project/wiki/wiki/RLP%E5%8D%8F%E8%AE%AE%E6%89%A9%E5%B1%95%E9%98%85%E8%AF%BB)
-
+- [HPB随机数接口文档](https://github.com/hpb-project/wiki/wiki/%E8%8E%B7%E5%8F%96HPB%E9%9A%8F%E6%9C%BA%E6%95%B0%E7%9A%84%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
+- [HPB硬件随机数服务](https://github.com/hpb-project/wiki/wiki/HPB%E7%A1%AC%E4%BB%B6%E9%9A%8F%E6%9C%BA%E6%95%B0%E6%9C%8D%E5%8A%A1)
 
 **HPB Dapp 开发**
 
@@ -38,7 +39,8 @@
 - [如何开发一个合约之扩展阅读](https://github.com/hpb-project/wiki/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E4%B8%80%E4%B8%AA%E5%90%88%E7%BA%A6%E4%B9%8B%E6%89%A9%E5%B1%95%E9%98%85%E8%AF%BB)
 - [HPB合约开发工具 Remix扩展阅读](https://github.com/hpb-project/wiki/wiki/HPB%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7--Remix%E6%89%A9%E5%B1%95%E9%98%85%E8%AF%BB)
 - [Solidity语言扩展阅读](https://github.com/hpb-project/wiki/wiki/Solidity%E8%AF%AD%E8%A8%80%E6%89%A9%E5%B1%95%E9%98%85%E8%AF%BB)
-
+- [操作指导-HPB主网代币发行](https://github.com/hpb-project/wiki/wiki/%E6%93%8D%E4%BD%9C%E6%8C%87%E5%AF%BC-HPB%E4%B8%BB%E7%BD%91%E4%BB%A3%E5%B8%81%E5%8F%91%E8%A1%8C)
+- [操作指导-将以太坊DApp迁移到HPB主网](https://github.com/hpb-project/wiki/wiki/%E6%93%8D%E4%BD%9C%E6%8C%87%E5%AF%BC-%E5%B0%86%E4%BB%A5%E5%A4%AA%E5%9D%8ADApp%E8%BF%81%E7%A7%BB%E5%88%B0HPB%E4%B8%BB%E7%BD%91)
 
 **HPB 钱包开发**
 
