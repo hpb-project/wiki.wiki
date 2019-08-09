@@ -1,4 +1,4 @@
-# Migrating a Ethereum DApp to the HPB MainNet
+# Migrating an Ethereum DApp to the HPB MainNet
 
 ## Introduction
 
