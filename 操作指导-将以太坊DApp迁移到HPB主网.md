@@ -53,7 +53,7 @@
 
 ## 4.使用myhpbwallet.com部署HPB智能合约
 
-访问https://myhpbwallet.com，点击合约链接。继续点击“部署合约”，把字节码拷贝到窗口中。Gas limit设置成自动。请注意不要调低价格，否则合约可能会创建失败。选择签名的方式，使用ledger或者私钥。
+访问[https://myhpbwallet.com](https://myhpbwallet.com)，点击合约链接。继续点击“部署合约”，把字节码拷贝到窗口中。Gas limit设置成自动。请注意不要调低价格，否则合约可能会创建失败。选择签名的方式，使用ledger或者私钥。
 
 ![img](https://github.com/BlockGeekOrg/blockchain-courses/blob/master/3.6.png?raw=true)
 
