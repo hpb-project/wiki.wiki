@@ -19,7 +19,7 @@
 
 ## 2.编译ERC20代币源代码
 
-你可以从0开始开发自己的ERC20合约，也可以自定义一个已经存在：https://etherscan.io/address/0x1c95b093d6c236d3ef7c796fe33f9cc6b8606714#code
+你可以从0开始开发自己的ERC20合约，也可以自定义一个模板：https://etherscan.io/address/0x1c95b093d6c236d3ef7c796fe33f9cc6b8606714#code
 
 代码写好之后就可以开始编译，编译结束后点击“详情”、
 
@@ -33,11 +33,11 @@
 
 ## 3.使用myhpbwallet.com部署HPB智能合约
 
-访问https://myhpbwallet.com，点击合约链接。继续点击“部署合约”，把字节码拷贝到窗口中。Gas limit设置成自动。请注意不要调低价格，否则合约可能会创建失败。选择签名的方式，使用ledger或者私钥。
+访问[https://myhpbwallet.com](https://myhpbwallet.com)，点击合约链接。继续点击“部署合约”，把字节码拷贝到窗口中。Gas limit设置成自动。请注意不要调低价格，否则合约可能会创建失败。选择签名的方式，使用ledger或者私钥。
 
 ![img](https://github.com/BlockGeekOrg/blockchain-courses/blob/master/2.3.png?raw=true)
 
-一旦交易被传送到网络中，页面的底部会出现绿色的区域。确保你复制了地址，这个是后续用来和前端应用交互的地址。下一步点击 “Access Wallet” 链接，并用钱包认证。然后你可以点击 “增加自定义代币“。输入之前复制的合约地址，代币符号以及小数位数。如果有问题可以访问https://hpbscan.org并且查看上一笔交易是否成功。（很多交易因为Gas Limit太低失败）
+一旦交易被传送到网络中，页面的底部会出现绿色的区域。确保你复制了地址，这个是后续用来和前端应用交互的地址。下一步点击 “Access Wallet” 链接，并用钱包认证。然后你可以点击 “增加自定义代币“。输入之前复制的合约地址，代币符号以及小数位数。如果有问题可以访问[https://hpbscan.org](https://hpbscan.org)并且查看上一笔交易是否成功。（很多交易因为Gas Limit太低失败）
 
 ![img](https://github.com/BlockGeekOrg/blockchain-courses/blob/master/2.5.png?raw=true)
 
