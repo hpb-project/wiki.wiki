@@ -9,7 +9,7 @@
 - Familiar with the basic syntax and use of Git version management
 - Familiar with the SpingBoot development (this demo is provided based on Springboot source code)
 - Familiar with the basic principles of blockchain
-- As for how to access HPB main network, please visit https://www.hpb.io/client
+- As for how to access HPB main network, please visit https://www.hpb.io/developer
 
 ### 1.2 Environment preparation
 
@@ -17,7 +17,7 @@
 - Eclipse4.7 or above version
 - Eclipse is equipped with Git plugin
 - Eclipse is equipped with Spring plugin
-- JAVA SDK for HPB main network can be downloaded here: https://www.hpb.io/client
+- JAVA SDK for HPB main network can be downloaded here: https://www.hpb.io/developer
 - Since it is a maven project, it downloads jars necessary for the project from network, so the machine needs to have internet connection.
 
 ### 1.3 Source code address
