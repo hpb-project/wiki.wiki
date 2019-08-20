@@ -7,6 +7,7 @@
 - Familiar with basic syntax and usage of Git version management
 - Familiar with basic principles of blockchain
 - Please visit https://www.hpb.io/developer for how to access HPB main network
+- You can either setup your own sync node, or access the public node at http://pub.node.hpb.io
 
 ### 1.2 Source code address
 
