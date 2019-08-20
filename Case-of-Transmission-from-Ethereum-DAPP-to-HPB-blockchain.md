@@ -12,7 +12,7 @@ Targeted readers: community developers, testers, operation and maintenance perso
 
 The DAPP project has been set up with the hope of promoting comprehensive construction of DAPP system, implementing specific requirements of software product line development and domain engineering, and forming the basic framework and of the independent property rights and domain component library. 
 
-### 2 Smoothly transmit HPB tokens based on ERIC20 from Ethereum to HPB blockchain
+### 2 Smoothly transmit HPB tokens based on ERC-20 from Ethereum to HPB blockchain
 
 #### 2.1 The transmission procedure is as follows:
 
