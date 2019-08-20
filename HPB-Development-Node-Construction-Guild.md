@@ -37,89 +37,9 @@ Input the command: ping 47.254.133.46 and console will output summary informatio
 Hint: If the server location and node location are in the same continent, it only meet the standard when the packet loss is 0% and the delay is less than 100ms ; (For example, if a domestic server connects Beijing or Shanghai nodes, the packet loss should be 0%); When different continents are connected, the packet loss generally exists and the delay generally does not exceed 300ms. But the standard threhold is difficult to define. When the user is uncertain about the proportion of the packet loss and the delay, please consult the HPB community staff to see whether these two parameters meet the standard.
 
 Users who do not meet the standard need to contact the network service provider or data center to solve the network problem.
-​                          
+​
 
-## 2. Source code building example
-
-(1)      Step 1 determine the program execution path
-
-         Enter **sudo mkdir** */home/ghpb-bin* to create the program execution path; among which /home/ghpb-bin can be changed to the specified path；             
-         Switch to ROOT user and enter the ROOT account and password as required;
-
-(2)      Step 2 Select the download path
-
-         Enter cd /home/ in which /home/ can be changed to the specified path
-
-(3)      Step 3 Download HPB main network executable program Download HPB main network executable
-
-         Enter **sudo git clone** *https://github.com/hpb-project/hpb-release*
-
-   Hint: If it shows go-hpb already exists, enter the command: rm -rf go-hpb before downloading the go-hpb source.
-
-(4)       Step 4 Visit the HPB main network executable program
-
-          Enter **cd** *hpb-release/* to visit hpb-release directory, enter  ls command to visit directory file, and bin, config, and README.md three files are available.
-
-(5)       Step 5 Copy creation file into the execution path
-
-          Enter **cd** *config/* to visit config directory and continue to enter **sudo** **cp** *gensis.json /home/ghpb-bin/**;* where /hone/gphb-bin/ is program execution path that you set.
-
-(6)        Step 6 Enter the download path
-
-           Enter **cd** */home/* to download the source code to the home directory, where /home/ can be changed to the source download path.
-
-Index: [HPB source code](https://github.com/hpb-project)
-
-(7)        Step 7 compile go-hpb
-
-           Enter **cd** *go-hpb/*; continue to enter **make all** to compile go-hpb;
-
-(8)        Step 8 copy the program into the execution path
-
-           Enter **sudo cp** *build/bin/\* /home/ghpb-bin/*;
-           in which /home/ghpb-bin/ is the program execution path set for you;
-
-(9)        Step 9 Initialize the node
-
-           Enter **cd** */home/ghpb-bin/* to visit the program execution path; continue to enter **sudo** *./ghpb* **--datadir** *node/data* **init** * Gensis.json*, when "Successfully wrote genesis state database=chaindata" appears, continue the next step; /home/ghpb-bin/ is the program execution path set for you;
-
-(10)       Step 10 Export the account
-           Export your account information file from HPB wallet, enter cd node/data/ and continue to enter mkdir keystore. Enter ls to see ghpb and keystore two files.
-
-​           Enter the path /home/ghpb-bin/node/data/keystore in order, and copy the account information file into the keystore folder.
-
-Hint: If you do not have permission to enter this directory, enter the command chmod 777 /home/ghpb-bin -R and visit again.
-
-(11)        Step 11 Create a new account
-
-            Enter ./ghpb --datadir node/data account new. Wait a moment and set the password for the new account as required. Enter again to come back to the new account address. The user needs to record the address.
-
-(12)       Step 12 Startup node
-**Startup one**: Enter **cd** */home/ghpb-bin/* to visit the ghpb-bin directory and continue to enter
-
-```
-Sudo ./ghpb --datadir node/data --networkid 100 --port 3004 --syncmode full --nodetype synnode console;
-```
-
-​            When the message "Welcome to the GHPB JavaScript console!" appears, the node is successfully started.
-
-(13)     Hint: The port number of the test bandwidth between nodes is the local ghpb port number plus 100; the local port (such as 3004) in the development node firewall must be open, the test bandwidth port can be closed. When the startup one is selected, if the user exits the remote server or the terminal is turned off, the node program will stop running.
-
-**Startup two**: Enter **cd** */home/ghpb-bin/* to visit ghpb-bin directory, continue to enter
-
-```
-Sudo nohup ./ghpb --datadir node/data --networkid 100 --verbosity 3 --syncmode full --rpc --rpcapi hpb,web3,admin,txpool,debug,personal,net,miner,prometheus --nodetype synnode &
-```
-
-Then, press enter twice;
-
-Hint: The port number of the test bandwidth between nodes is  local ghpb port number plus 100; the local port in the development node firewall (default is 30303) must be open, the test bandwidth port can be closed, wait for 15s and continue to enter the command:
-
-```
-Sudo *./ghpb* attach http://127.0.0.1:8545
-```
-
-## 3. Example of executable file construction
+## 2. Example of executable file construction
 
 (1)     Step 1 determines program execution path
                  Enter **sudo mkdir** */home/ghpb-bin* to create  program execution path in which /home/ghpb-bin can be changed to specified path
@@ -203,3 +123,77 @@ Hint: The port number of the test bandwidth between nodes is the local ghpb port
 sudo ./ghpb attach http://127.0.0.1:8545
 ```
 
+
+
+## 3. Source code building example
+
+(1)      Step 1 determine the program execution path
+
+         Enter **sudo mkdir** */home/ghpb-bin* to create the program execution path; among which /home/ghpb-bin can be changed to the specified path；             
+         Switch to ROOT user and enter the ROOT account and password as required;
+
+(2)      Step 2 Select the download path
+
+         Enter cd /home/ in which /home/ can be changed to the specified path
+
+(3)      Step 3 Download HPB main network executable program Download HPB main network executable
+
+         Enter **sudo git clone** *https://github.com/hpb-project/hpb-release*
+
+   Hint: If it shows go-hpb already exists, enter the command: rm -rf go-hpb before downloading the go-hpb source.
+
+(4)       Step 4 Visit the HPB main network executable program
+
+          Enter **cd** *hpb-release/* to visit hpb-release directory, enter  ls command to visit directory file, and bin, config, and README.md three files are available.
+
+(5)       Step 5 Copy creation file into the execution path
+
+          Enter **cd** *config/* to visit config directory and continue to enter **sudo** **cp** *gensis.json /home/ghpb-bin/**;* where /hone/gphb-bin/ is program execution path that you set.
+
+(6)        Step 6 Enter the download path
+
+           Enter **cd** */home/* to download the source code to the home directory, where /home/ can be changed to the source download path.
+
+Index: [HPB source code](https://github.com/hpb-project)
+
+(7)        Step 7 compile go-hpb
+
+           Enter **cd** *go-hpb/*; continue to enter **make all** to compile go-hpb;
+
+(8)        Step 8 copy the program into the execution path
+
+           Enter **sudo cp** *build/bin/\* /home/ghpb-bin/*;
+           in which /home/ghpb-bin/ is the program execution path set for you;
+
+(9)        Step 9 Initialize the node
+
+           Enter **cd** */home/ghpb-bin/* to visit the program execution path; continue to enter **sudo** *./ghpb* **--datadir** *node/data* **init** *Gensis.json*, when "Successfully wrote genesis state database=chaindata" appears, continue the next step; /home/ghpb-bin/ is the program execution path set for you;
+
+(10)        Step 11 Create a new account
+
+            Enter ./ghpb --datadir node/data account new. Wait a moment and set the password for the new account as required. Enter again to come back to the new account address. The user needs to record the address.
+
+(11)       Step 12 Startup node
+**Startup one**: Enter **cd** */home/ghpb-bin/* to visit the ghpb-bin directory and continue to enter
+
+```
+Sudo ./ghpb --datadir node/data --networkid 100 --port 3004 --syncmode full --nodetype synnode console;
+```
+
+​            When the message "Welcome to the GHPB JavaScript console!" appears, the node is successfully started.
+
+(12)     Hint: The port number of the test bandwidth between nodes is the local ghpb port number plus 100; the local port (such as 3004) in the development node firewall must be open, the test bandwidth port can be closed. When the startup one is selected, if the user exits the remote server or the terminal is turned off, the node program will stop running.
+
+**Startup two**: Enter **cd** */home/ghpb-bin/* to visit ghpb-bin directory, continue to enter
+
+```
+Sudo nohup ./ghpb --datadir node/data --networkid 100 --verbosity 3 --syncmode full --rpc --rpcapi hpb,web3,admin,txpool,debug,personal,net,miner,prometheus --nodetype synnode &
+```
+
+Then, press enter twice;
+
+Hint: The port number of the test bandwidth between nodes is  local ghpb port number plus 100; the local port in the development node firewall (default is 30303) must be open, the test bandwidth port can be closed, wait for 15s and continue to enter the command:
+
+```
+sudo ./ghpb attach http://127.0.0.1:8545
+```
