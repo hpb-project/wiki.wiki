@@ -27,7 +27,7 @@ You need to run a local HPB node to use this library.
 CDN
 
 ```html
-<script type="text/javascript" src="https://hpb.io/web_hpb.min.js"></script>
+<script type="text/javascript" src="https://YOURURL/web_hpb.min.js"></script>
 ```
 
 - Include `web3_hpb.min.js` in your html file.
@@ -47,7 +47,7 @@ Set a provider (`HttpProvider`):
 
 ```js
 // Set the provider you want from Web3.providers
-web3 = new Web3(new Web3.providers.HttpProvider("http://localhost:8545"));
+web3 = new Web3(new Web3.providers.HttpProvider("http://pub.node.hpb.io"));
 ```
 
 There you go, now you can use it:
@@ -118,7 +118,7 @@ var balance = web3Hpb.hpb.getBalance(coinbase);
 <script type="text/javascript">
     var web3_hpb = require('web3_hpb');
     var web3_hpb = new web3_hpb();
-    web3_hpb.setProvider(new web3_hpb.providers.HttpProvider("http://localhost:8545"));
+    web3_hpb.setProvider(new web3_hpb.providers.HttpProvider("http://pub.node.hpb.io"));
     // solidity code code
     var source = "" +
     "pragma solidity ^0.4.6;" +
@@ -188,7 +188,7 @@ var balance = web3Hpb.hpb.getBalance(coinbase);
 <script type="text/javascript">
     var web3_hpb = require('web3_hpb');
     var web3_hpb = new web3_hpb();
-    web3_hpb.setProvider(new web3_hpb.providers.HttpProvider("http://localhost:8545"));
+    web3_hpb.setProvider(new web3_hpb.providers.HttpProvider("http://pub.node.hpb.io"));
     // solidity code code
     var source = "" +
     "pragma solidity ^0.4.6;" +
@@ -261,7 +261,7 @@ var balance = web3Hpb.hpb.getBalance(coinbase);
     <script type="text/javascript">
         var web3_hpb = require('web3_hpb');
         var web3_hpb = new web3_hpb();
-        web3_hpb.setProvider(new web3_hpb.providers.HttpProvider('http://localhost:8545'));
+        web3_hpb.setProvider(new web3_hpb.providers.HttpProvider('http://pub.node.hpb.io'));
         var source = "" +
         "pragma solidity ^0.4.6;" +
         "contract Contract { " +
@@ -348,7 +348,7 @@ var balance = web3Hpb.hpb.getBalance(coinbase);
     var web3_hpb = require('web3_hpb');
     var web3_hpb = new web3_hpb();
     var BigNumber = require('bignumber.js');
-    web3_hpb.setProvider(new web3_hpb.providers.HttpProvider("http://localhost:8545"));
+    web3_hpb.setProvider(new web3_hpb.providers.HttpProvider("http://pub.node.hpb.io"));
     var from = web3_hpb.hpb.coinbase;
     web3_hpb.hpb.defaultAccount = from;
     var nameregAbi = [
@@ -540,7 +540,7 @@ var balance = web3Hpb.hpb.getBalance(coinbase);
 <script type="text/javascript">
     var web3_hpb = require('web3_hpb');
     var web3_hpb = new web3_hpb();
-    web3_hpb.setProvider(new web3_hpb.providers.HttpProvider("http://localhost:8545"));
+    web3_hpb.setProvider(new web3_hpb.providers.HttpProvider("http://pub.node.hpb.io"));
     var from = web3_hpb.hpb.coinbase;
     web3_hpb.hpb.defaultAccount = from;
     window.onload = function () {
@@ -641,7 +641,7 @@ var balance = web3Hpb.hpb.getBalance(coinbase);
 var web3_hpb = require('../index.js');
 var web3_hpb = new web3_hpb();
 
-web3_hpb.setProvider(new web3_hpb.providers.HttpProvider('http://localhost:8545'));
+web3_hpb.setProvider(new web3_hpb.providers.HttpProvider('http://pub.node.hpb.io'));
 
 var coinbase = web3_hpb.hpb.coinbase;
 console.log(coinbase);
@@ -863,7 +863,7 @@ function execute(){
 //setContractAddress('<Provide the deployed contract address>');
 
 // Value 4- If required please update with a different message
-setHpbURL('http://localhost:8545');
+setHpbURL('http://pub.node.hpb.io');
 
 // Value 5- If required please update with a Hpb URL
 setMessage('This the test sign message');
