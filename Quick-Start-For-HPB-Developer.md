@@ -37,6 +37,8 @@ For developers' needs, we have prepared the following articles. You can create a
 
 [How to Build HPB Sync-Nodes quickly by Docker](https://github.com/hpb-project/manual/wiki/How-to-build-HPB-full-nodes-in-a-quick-manner-through-docker)
 
+If you do not wish to setup your own node, you can also use our public node for API requests at http://pub.node.hpb.io
+
 ### 7. How to interact with HPB main network?
 
 - [Web3 JavaScript API](https://github.com/wgllele/web3_for_hpb) -  This is JavaScript SDK used to connect HPB nodes.
