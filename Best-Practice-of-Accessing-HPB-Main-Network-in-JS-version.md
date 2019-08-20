@@ -6,7 +6,7 @@
 - Familiar with basic syntax and usage of JavaScript
 - Familiar with basic syntax and usage of Git version management
 - Familiar with basic principles of blockchain
-- Please visit https://www.hpb.io/client for how to access HPB main network
+- Please visit https://www.hpb.io/developer for how to access HPB main network
 
 ### 1.2 Source code address
 
