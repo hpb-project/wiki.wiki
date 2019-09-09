@@ -2,4 +2,4 @@ With blockchain technology growing at an unprecedented pace and the world scramb
 
 HPB is a revolutionary permissionless blockchain architecture developed and operated by the HPB Foundation. Committed to becoming the world’s highest performing blockchain platform, HPB will pave the way for the blockchain technology revolution for businesses and consumers alike.
 
-If you want to know more information , please visit [HPB whitepaper](http://hpb.io/HPB_WhitePaper_en.pdf).
+If you want to know more information , please visit [HPB whitepaper](https://www.hpb.io/static/file/whitepaper/HPB_Whitepaper_English.pdf).
