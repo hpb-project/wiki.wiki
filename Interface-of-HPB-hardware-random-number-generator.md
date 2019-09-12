@@ -21,11 +21,11 @@ Return value: random number
 
 Example:
 
-curl -X POST -H "Content-Type: application/json" --data '{"jsonrpc":"2.0","method":"hpb_getRandom","params": ["latest"],"id":1}' http://pub.node.hpb.io
+`curl -X POST -H "Content-Type: application/json" --data '{"jsonrpc":"2.0","method":"hpb_getRandom","params": ["latest"],"id":1}' http://pub.node.hpb.io`
 
 Return value:
 
-{"jsonrpc":"2.0","id":1,"result":"0x45e5b62b748859b8eaf245406f5734244c5fef80d65f973b0a96407cf733db51"}
+`{"jsonrpc":"2.0","id":1,"result":"0x45e5b62b748859b8eaf245406f5734244c5fef80d65f973b0a96407cf733db51"}`
 
  
 
@@ -33,11 +33,11 @@ Return value:
 
 example: 
 
-curl -X POST -H "Content-Type: application/json" --data '{"jsonrpc":"2.0","method":"hpb_getRandom","params":  ["0x3f21"],"id":1}' http://pub.node.hpb.io
+`curl -X POST -H "Content-Type: application/json" --data '{"jsonrpc":"2.0","method":"hpb_getRandom","params":  ["0x3f21"],"id":1}' http://pub.node.hpb.io`
 
 return value
 
-{"jsonrpc":"2.0","id":1,"result":"0x45e5b62b748859b8eaf245406f5734244c5fef80d65f973b0a96407cf733db51"}
+`{"jsonrpc":"2.0","id":1,"result":"0x45e5b62b748859b8eaf245406f5734244c5fef80d65f973b0a96407cf733db51"}`
 
  
 
