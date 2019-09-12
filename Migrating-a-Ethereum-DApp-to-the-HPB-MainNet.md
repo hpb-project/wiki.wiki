@@ -267,7 +267,7 @@ API Reference: http://open.hpb.io/#/about?id=9
 
 There are some differences in the API between Ethereum and HPB, but in the vast majority of cases you simply need to change the API to use hpb_ instead of eth_, and it will work. You can see an example below which shows the current block number in Hex format, using the publicly available node:
 
-curl -H "Content-Type:application/json" -X POST --data '{"jsonrpc":"2.0","method":"hpb_blockNumber","params":[],"id":83}' http://pub.node.hpb.io
+`curl -H "Content-Type:application/json" -X POST --data '{"jsonrpc":"2.0","method":"hpb_blockNumber","params":[],"id":83}' http://pub.node.hpb.io`
 
 ## 8.    Summary
 
