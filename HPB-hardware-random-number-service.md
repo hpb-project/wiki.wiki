@@ -18,7 +18,7 @@ The true random number generator is non-deterministic so no one knows the result
 
 Also, the pseudo-random number generator is periodic because the math formula is regular. The true random number generator is aperiodic because the physical phenomenon is irregular.
 
-Pseudo random number generators are not suitable for applications like data encryption, games and gambling due to its nondeterministic nature. Hence there is a need for true random number generators. HPB is able to provide true hardware random number generation, and the functionality is introduced in chapter two.
+Pseudo random number generators are not suitable for applications like data encryption, games and gambling due to its deterministic nature. Hence there is a need for true random number generators. HPB is able to provide true hardware random number generation, and the functionality is introduced in chapter two.
 
 ## 2.   The HPB hardware random number service
 
