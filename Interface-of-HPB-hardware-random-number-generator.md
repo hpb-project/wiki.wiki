@@ -53,25 +53,25 @@ Contract example:
 
 \```
 
-pragma solidity ^0.5.1;
+`pragma solidity ^0.5.1;`
 
-contract MYTEST{
+`contract MYTEST{`
 
-​    bytes32 random;
+`​    bytes32 random;`
 
-​    function getrandom()public {
+`​    function getrandom()public {`
 
-​           random = block.random;
+`​           random = block.random;`
 
-​    }
+`​    }`
 
-​    function print() view public returns(bytes32){
+`​    function print() view public returns(bytes32){`
 
-​        return random;
+`​        return random;`
 
-​    }
+`​    }`
 
-}
+`}`
 
 \```
 
