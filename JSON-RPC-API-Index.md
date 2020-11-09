@@ -130,8 +130,7 @@ highestBlock: QUANTITY - The estimated highest block
 
 ```
 // Request
-curl -H "Content-Type:application/json" -X POST --data '{"jsonrpc":"2.0","method":"hpb_isSyncing","params":[],"id":1}'
-
+curl -H "Content-Type:application/json" -X POST --data '{"jsonrpc":"2.0","method":"hpb_syncing","params":[],"id":64}'
 // Result
 {
   "id":1,
