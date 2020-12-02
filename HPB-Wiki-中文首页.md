@@ -53,7 +53,7 @@
 
 **HPB Mainnet/TestNet 入口**
 
-- [HPB开发节点搭建指导](https://github.com/hpb-project/wiki/wiki/HPB%E5%BC%80%E5%8F%91%E8%8A%82%E7%82%B9%E6%90%AD%E5%BB%BA%E6%8C%87%E5%AF%BC)
+- [HPB同步节点搭建指导](https://github.com/hpb-project/wiki/wiki/HPB%E5%BC%80%E5%8F%91%E8%8A%82%E7%82%B9%E6%90%AD%E5%BB%BA%E6%8C%87%E5%AF%BC)
 - [HPB服务器安全加固指南](https://github.com/hpb-project/wiki/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AE%89%E5%85%A8%E5%8A%A0%E5%9B%BA%E6%8C%87%E5%8D%97)
 - [如何通过docker快速搭建HPB全节点](https://github.com/hpb-project/wiki/wiki/%E5%A6%82%E4%BD%95%E9%80%9A%E8%BF%87docker%E5%BF%AB%E9%80%9F%E6%90%AD%E5%BB%BAHPB%E5%85%A8%E8%8A%82%E7%82%B9)
 - [HPB私链搭建教程](https://github.com/hpb-project/wiki/wiki/HPB%E7%A7%81%E9%93%BE%E6%90%AD%E5%BB%BA%E6%95%99%E7%A8%8B)
